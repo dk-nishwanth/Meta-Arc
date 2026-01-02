@@ -1,0 +1,9 @@
+
+{
+  "name": "Nexus Management System",
+  "description": "A high-end, AI-powered management platform for user tracking, batch operations, and assessment oversight, featuring a modern glassmorphic UI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
