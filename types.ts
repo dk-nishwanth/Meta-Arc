@@ -194,7 +194,7 @@ export interface AppState {
     };
   };
   ui: {
-    activeTab: 'dashboard' | 'users' | 'batches' | 'assessments' | 'reports' | 'settings';
+    activeTab: 'dashboard' | 'users' | 'batches' | 'assessments' | 'activities' | 'reports' | 'settings';
     notifications: { id: string; type: 'success' | 'error' | 'info'; message: string }[];
     modal: {
       isOpen: boolean;

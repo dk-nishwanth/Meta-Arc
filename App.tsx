@@ -7,6 +7,7 @@ import Dashboard from './pages/Dashboard';
 import Users from './pages/Users';
 import Batches from './pages/Batches';
 import Assessments from './pages/Assessments';
+import Activities from './pages/Activities';
 import Reports from './pages/Reports';
 import Settings from './pages/Settings';
 
@@ -344,6 +345,7 @@ const App: React.FC = () => {
              {state.ui.activeTab === 'users' && <Users state={state} setState={setState} />}
              {state.ui.activeTab === 'batches' && <Batches state={state} setState={setState} />}
              {state.ui.activeTab === 'assessments' && <Assessments state={state} setState={setState} />}
+             {state.ui.activeTab === 'activities' && <Activities state={state} setState={setState} />}
              {state.ui.activeTab === 'reports' && <Reports state={state} setState={setState} />}
              {state.ui.activeTab === 'settings' && <Settings state={state} onLogout={handleLogout} />}
         </main>

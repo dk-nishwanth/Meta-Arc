@@ -1,7 +1,7 @@
 import React from 'react';
 import { 
   LayoutDashboard, Users as UsersIcon, Layers, BookOpen, 
-  PieChart as PieChartIcon, Settings
+  PieChart as PieChartIcon, Settings, Activity
 } from 'lucide-react';
 import { AppState } from '../types';
 
@@ -38,6 +38,7 @@ const Sidebar: React.FC<SidebarProps> = ({ state, setState }) => {
         <SidebarIcon icon={UsersIcon} active={state.ui.activeTab === 'users'} onClick={() => setState(p => ({ ...p, ui: { ...p.ui, activeTab: 'users' }}))} />
         <SidebarIcon icon={Layers} active={state.ui.activeTab === 'batches'} onClick={() => setState(p => ({ ...p, ui: { ...p.ui, activeTab: 'batches' }}))} />
         <SidebarIcon icon={BookOpen} active={state.ui.activeTab === 'assessments'} onClick={() => setState(p => ({ ...p, ui: { ...p.ui, activeTab: 'assessments' }}))} />
+        <SidebarIcon icon={Activity} active={state.ui.activeTab === 'activities'} onClick={() => setState(p => ({ ...p, ui: { ...p.ui, activeTab: 'activities' }}))} />
         <SidebarIcon icon={PieChartIcon} active={state.ui.activeTab === 'reports'} onClick={() => setState(p => ({ ...p, ui: { ...p.ui, activeTab: 'reports' }}))} />
       </nav>
       <div className="flex flex-col space-y-4">
